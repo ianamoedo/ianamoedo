@@ -1,4 +1,4 @@
-## Hi, I'm Ian Amoedo 👋📊
+### Hi, I'm Ian Amoedo 👋🤖📈
 
 I’m currently studying Data Science at IBMEC and enjoy working at the intersection of data, analytics, and intelligent systems to solve practical problems.
 
